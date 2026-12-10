@@ -2,6 +2,14 @@
 
 Simplified graphics for the [open-field Sidechain pack](https://github.com/seajaysec/open-field-packs/tree/main/sidechain) for the Teenage Engineering OP-1 Field.
 
+![Sidechain interface](sidechain.png)
+
+## Download
+
+[Download the compiled Sidechain pack from GitHub Releases](https://github.com/iofthebehodler/sidechain-reskin/releases)
+
+Copy `sidechain.pack` into the OP-1 Field's open-field pack installation folder using your usual open-field installation procedure. Use a release compatible with your installed firmware.
+
 ## Changes
 
 - Minimal envelope visualization with independent attack, hold and release geometry.
